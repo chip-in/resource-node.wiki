@@ -1,5 +1,6 @@
-# resource-node について
-resource-node は、Chip-in プラットフォームにおけるリソースノードとしてアプリケーションをデプロイするための JavaScript ライブラリである。
+# resource-node 
+resource-node は、アプリケーションを Chip-in プラットフォームのリソースノードとしてデプロイするための JavaScript ライブラリである。
+
 ## About 
 * Chip-in プラットフォームについて
 * Get Started
