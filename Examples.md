@@ -1,4 +1,3 @@
-# Examples
 ## Basic examples
 - [browser-node](https://github.com/chip-in/resource-node/tree/master/examples/browser-node)
 - [fetch](https://github.com/chip-in/resource-node/tree/master/examples/fetch)
