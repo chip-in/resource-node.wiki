@@ -335,7 +335,7 @@
 
 | Param | Type | Description |
 | --- | --- | --- |
-| msg | <code>string</code> | メッセージ |
+| msg | <code>Buffer</code> | メッセージ |
 
 
 
