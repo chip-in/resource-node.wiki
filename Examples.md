@@ -9,5 +9,3 @@
 - [rn-proxy-server](https://github.com/chip-in/rn-proxy-server)
 - [rn-contents-server](https://github.com/chip-in/rn-contents-server)
 - [rn-mongodb-dadget](https://github.com/chip-in/rn-mongodb-dadget)
-
-- [examples](https://github.com/chip-in/resource-node/tree/master/examples)
