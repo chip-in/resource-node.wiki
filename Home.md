@@ -3,7 +3,7 @@ resource-node は、アプリケーションを Chip-in プラットフォーム
 
 ## About 
 * [[Chip-in プラットフォームについて]]
-* [[Get Started]]
+* [[Examples]]
 
 ## Guides
 * [[ノードクラスと構成情報]]
@@ -13,7 +13,6 @@ resource-node は、アプリケーションを Chip-in プラットフォーム
 * [[コンテキストオブジェクト]]
 * [[イベントリスナ]]
 * [[ログ]]
-* [[冗長化]]
 
 
 ## Reference
