@@ -1,4 +1,3 @@
-# Pub/Sub
 リソースノードは、MQTT(over WebSocket) によるPub/Sub 機能を提供する。
 
 ## MQTT仕様
