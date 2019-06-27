@@ -13,36 +13,6 @@ mount 関数を使用することで、コアノードの指定したパスへ�
 | loadBalancing | 複数のノードによる負荷分散 |
 | localOnly | 同一リソースノード内専用のサービス。このモードでマウントされたパスは、このリソースノードの fetch 経由でのみアクセス可能となり、コアノードを経由したリクエストではアクセスできない |
 
-### コード例
-```JavaScript
-class ProxyImpl extends Proxy{
-  constructor(rnode) {
-    super();
-    this.rnode = rnode;
-  }
-  onReceive(req, res) {
-    res.writeHead(200);
-    res.end("requestURL is =>" + req.url)
-    return Promise.resolve(res)
-  }
-}
-class MyProxyService extends ServiceEngine{
-  constructor(option){
-    this.path = option.path;
-    this.proxy = new ProxyImpl()
-  }
-  start(rnode){
-    return rnode.mount("/a/my-proxy-service/", "loadBalancing", this.proxy)
-    .then((mountId)=>this.mountId = mountId)
-    .then(()=>rnode.fetch("/a/my-proxy-service/path_is_prefix_match")
-    .then((resp)=>resp.text())
-    .then((txt)=>console.log(txt)) // "requestURL is => http://core_node_fqdn/a/my-proxy-service/path_is_prefix_match"
-  }
-  stop(rnode) {
-    return rnode.unmount(this.mountId);
-  }
-}
-```
 ## HTTPクライアント
 fetch 関数を使用することで、HTTPクライアント動作を実現できる。
 ### Fetch APIとの差異
